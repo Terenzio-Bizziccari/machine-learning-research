@@ -4,6 +4,17 @@ Statistical learning theory, generalization, classical learning algorithms, and 
 
 [All topics](../../README.md)
 
+## Subtopics
+
+- [Game Theory and Planning](game-theory-and-planning/README.md)
+
 ## Resources
 
-No resources have been added to this category yet.
+### [Advanced Linear Algebra: Foundations to Frontiers](https://www.cs.utexas.edu/~flame/laff/alaff/frontmatter.html)
+
+Robert van de Geijn, Margaret Myers · 2026 · The University of Texas at Austin
+
+- **Type:** Book
+- **Tags:** `numerical-linear-algebra`, `matrix-computations`, `mathematical-foundations`
+
+An online textbook on numerical linear algebra that relates matrix factorizations and other core algorithms to their practical computation.

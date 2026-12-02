@@ -13,6 +13,7 @@ Use the [topic index](README.md) for current category descriptions. The examples
 - Put general-purpose optimization and mathematical analyses of learning in Foundations and Learning Methods. Put neural-network-specific learning methods and architectures in Deep Learning and Architectures.
 - Put work centered on language-model behavior, adaptation, alignment, or evaluation in Language Models. Put general advances in reinforcement learning and sequential decision-making in Reinforcement Learning, even when a language model is one demonstration.
 - Put work whose main contribution is throughput, latency, memory, or resource efficiency in ML Systems and Efficient Computing, including serving systems and hardware-aware training or inference. Classify learning methods by their research contribution when their runtime measurements support a separate methodological result.
+- Use Game Theory and Planning for equilibrium concepts and search under imperfect information. Use Performance Analysis and Numerical Kernels when the main contribution is performance diagnosis or kernel implementation.
 - Use this repository when the work advances a general learning method or ML system. Use `trading-research` when a trading or market-design question drives the contribution, including applications of machine learning to trading.
 
 ## Dynamic Taxonomy Management
@@ -96,7 +97,7 @@ Use one `###` heading per resource under `## Resources`. Keep entries newest yea
 ```
 
 - **Title, DOI, and category.** The title link is the paper link. When it points to `doi.org`, that URL records the DOI. The category is determined by the containing directory.
-- **Type.** Use `Journal article`, `Conference paper`, `Preprint`, `Working paper`, `Technical report`, `Thesis`, `Technical article`, or, when the scholarly publication format cannot be determined, `Research paper`. An invited talk or workshop presentation is insufficient evidence of publication in proceedings.
+- **Type.** Use `Journal article`, `Conference paper`, `Preprint`, `Working paper`, `Technical report`, `Thesis`, `Technical article`, `Book`, `Course notes`, or, when the scholarly publication format cannot be determined, `Research paper`. An invited talk or workshop presentation is insufficient evidence of publication in proceedings.
 - **Review and format.** Add `Review: Peer-reviewed` only when verified for the published work or track. Use `Review: Not peer-reviewed` when verified and material. A preprint or working-paper designation describes the cited version. Add `Format: Survey` for surveys or review papers regardless of their publication type. This field describes the work's purpose and is independent of its review status.
 - **Access and versions.** Use `PDF · version of record`, `PDF · accepted manuscript`, `PDF · preprint`, or `PDF · working paper` when confirmed. Use `PDF` when the identity is clear but the version is unspecified. If the public copy has only a stable landing page, use `Open copy` with the version when known. Keep earlier IDs or DOI links in `Versions` when they help identify or locate another version.
 - **Code.** Check that the repository belongs to the authors, their institution, or the official project. Label a relevant independent implementation `Third-party implementation`.
